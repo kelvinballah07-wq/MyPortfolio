@@ -4,7 +4,7 @@ export const profile = {
   role: "Web Developer",
   intro:
     "I am a third-year software engineering student at Unilak-Kigali, building fast, clean websites and web apps for small businesses and startups.",
-  photo: "/image.jpeg",
+  photo: "image.jpeg",
   email: "kelvinballah07@gmail.com",
   github: "https://github.com/kelvinballah07-wq",
   linkedin: "https://www.linkedin.com/feed/",
@@ -40,9 +40,9 @@ export const skills = [
 ];
 
 export const projects = [
-  { title: "JosLeeCrocs", photo: "/image1.png", text: "An e-commerce website for JosLeeCrocs.", link: "https://github.com/kelvinballah07-wq" },
-  { title: "Apple.com", photo: "/image2.png",  text: "A modern landing page for Apple's product showcase.", link: "https://github.com/kelvinballah07-wq" },
-  { title: "WordPress.com", photo: "/image3.png", text: "A mobile-first application for sales.", link: "https://github.com/kelvinballah07-wq" },
+  { title: "JosLeeCrocs", photo: "image1.png", text: "An e-commerce website for JosLeeCrocs.", link: "https://github.com/kelvinballah07-wq" },
+  { title: "Apple.com", photo: "image2.png",  text: "A modern landing page for Apple's product showcase.", link: "https://github.com/kelvinballah07-wq" },
+  { title: "WordPress.com", photo: "image3.png", text: "A mobile-first application for sales.", link: "https://github.com/kelvinballah07-wq" },
 ];
 
 type Plan = { name: string; price: string; featured?: boolean; items: string[] };
